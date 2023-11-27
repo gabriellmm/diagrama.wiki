@@ -1,6 +1,6 @@
 #histórias de usuários
 
-Identificador | História 
+|Identificador | História |
 |---------|------|
 * Vigilante| eu como vigilante quero um cadastro para o aluno poder pegar as chaves ] 
 | Professor| eu como professor quero saber os horários em que está disponivel as chaves| 
