@@ -11,4 +11,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 | Ator ||Descrição |
 |- - - ||- - - - - |
-|Coodenador |O coordenador autorizara o pedido de uso das chaves e cadastrara novas chaves 
+| Coodenador |O coordenador autorizara o pedido de uso das chaves e cadastrara novas chaves.|
