@@ -10,5 +10,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2.1 Atores de Casos de Uso
 
 | Ator ||Descrição |
-|——————-||————————- |
-|Coodenador |O coordenador autorizara o pedido de uso das chaves e cadastrara novas chaves |
+|- - - ||- - - - - |
+|Coodenador |O coordenador autorizara o pedido de uso das chaves e cadastrara novas chaves 
