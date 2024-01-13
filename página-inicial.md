@@ -1,6 +1,6 @@
 # PROJETO - APS 
 
 
-|aluno | tarefa |
+| Aluno | tarefa |
 |--------------|----------|
 |Gabriel marques| todo o projeto.|
