@@ -40,12 +40,34 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 # 3.2.2 Lógica das Responsabilidades
 classe: Posse 
 Responsabilidade: cadastrar() - cadastrar a posse de uma chave para um usuário 
-* Criar um objeto usuário com os dados recebidos.
-* Criar um objeto chave com os dados recebidos.
-* Verificar se o usuário e chave existem
-* Verificar se a chave está disponível para uma nova posse
-* Verificar se o usuário tem autorização para receber a posse da chave.
+* 1. **Lógica da Verificação de Identidade:**
+   - Antes da entrega das chaves, é necessário verificar a identidade da pessoa solicitante para garantir autorização adequada.
 
-Responsabilidade: emAberto() - listar as chaves não devolvidas 
-* Verificar posses que estejam com data de devolução em aberto.
-* Listar os dados do usuário e da chave
+2. **Lógica do Registro:**
+   - Manter um registro detalhado de cada entrega e devolução das chaves, incluindo data, hora e responsável pela ação.
+
+3. **Lógica da Comunicação Antecipada:**
+   - Solicitar que os usuários solicitem a chave com antecedência, permitindo melhor planejamento e controle de acesso.
+
+4. **Lógica da Autorização Superior:**
+   - Exigir aprovação de um superior antes de autorizar a entrega de chaves, garantindo uma supervisão adequada.
+
+5. **Lógica da Inspeção Visual:**
+   - Realizar uma inspeção visual das chaves na entrega e devolução para garantir sua integridade.
+
+6. **Lógica da Responsabilidade Pessoal:**
+   - Reforçar a importância da responsabilidade pessoal ao manipular as chaves e alertar sobre as consequências de perda ou mau uso.
+
+7. **Lógica do Controle de Horário:**
+   - Estabelecer horários específicos para entrega e devolução das chaves, facilitando o monitoramento e evitando atrasos.
+
+8. **Lógica da Penalidade por Atraso ou Perda:**
+   - Implementar uma política clara de penalidades para atrasos na devolução ou perda das chaves, incentivando a responsabilidade.
+
+9. **Lógica da Notificação por E-mail ou Mensagem:**
+   - Enviar notificações automáticas por e-mail ou mensagem para lembrar os usuários sobre a entrega ou devolução das chaves.
+
+10. **Lógica da Checagem de Condição:**
+   - Verificar a condição das chaves durante a devolução, assegurando que estejam em boas condições para uso futuro.
+
+Lembrando que a implementação dessas lógicas deve ser adaptada às necessidades específicas do laboratório e suas políticas internas.
