@@ -70,4 +70,3 @@ Responsabilidade: cadastrar() - cadastrar a posse de uma chave para um usuário
 10. **Lógica da Checagem de Condição:**
    - Verificar a condição das chaves durante a devolução, assegurando que estejam em boas condições para uso futuro.
 
-Lembrando que a implementação dessas lógicas deve ser adaptada às necessidades específicas do laboratório e suas políticas internas.
