@@ -1,4 +1,4 @@
-# Introdução 
+![https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9](https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9)# Introdução 
 
 # 1.1Finalidade
 Este documento possui como finalidade a solução do problema do gerenciamento das chaves relacionadas à implementação arquitetural de controle de chaves, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal os servidores da escola.
@@ -24,7 +24,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |UC03-Notificação de confirmação|Notificação mandada a um usuário que fez uma solicitação|
 |UC04-Registro de chave em uso|confirmação de uso de uma chave,ou seja a confirmação de que um usuário|
 # 3 Visão Lógica
-
+![https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDUzMzkxMDIsIm5iZiI6MTcwNTMzODgwMiwicGF0aCI6Ii8xMzY2NDgzMDEvMjg1OTA3NTU4LTQ4OWRiYjQxLTExYTEtNDk4MS05Y2JlLWUwNWI1N2VlZjczMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDExNVQxNzEzMjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ZTlhZjU0ODU1ZjY4YmJkZGZmMGQ4NzAyNjc4NDUwZjkwYTU4OGJlY2U4YWI1MzliMTA0MTUyODNmZGIwNmIyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.sFRMrJ8cVBf2wTy4JhfS09Lyfgq6S5hqeDfPvD8e31M)# Introdução 
 
 # 3.2 Colaboração de classes
 O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
