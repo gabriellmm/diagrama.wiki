@@ -24,7 +24,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |UC03-Notificação de confirmação|Notificação mandada a um usuário que fez uma solicitação|
 |UC04-Registro de chave em uso|confirmação de uso de uma chave,ou seja a confirmação de que um usuário|
 # 3 Visão Lógica
-https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9![](https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9)
+
 
 # 3.2 Colaboração de classes
 O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
