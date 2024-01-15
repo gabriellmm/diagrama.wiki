@@ -1,4 +1,4 @@
-![https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9](https://private-user-images.githubusercontent.com/136648301/285907558-489dbb41-11a1-4981-9cbe-e05b57eef733.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9)#  lógico 
+ 
 
 # 1.1Finalidade
 Este documento possui como finalidade a solução do problema do gerenciamento das chaves relacionadas à implementação arquitetural de controle de chaves, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal os servidores da escola.
